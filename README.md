@@ -7,15 +7,26 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-38bdf8?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-47A248?style=for-the-badge&logo=mongodb&logoColor=white)](https://www.mongodb.com/)
+[![Deployment](https://img.shields.io/badge/Deployment-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://my-portfolio-mbnt.vercel.app/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 
 <br />
 
 **A production-grade, full-stack personal developer portfolio showcasing software engineering, AI/ML systems, and verified credentials.**
 
-[Explore Live Demo](http://localhost:3000) • [View Projects](#-featured-projects) • [Contact Me](mailto:ksaheem7055@gmail.com) • [LinkedIn](https://www.linkedin.com/in/khan-saheem-50535a28b/)
+### 🌐 **Live Website**: [https://my-portfolio-mbnt.vercel.app/](https://my-portfolio-mbnt.vercel.app/)
+
+[Explore Live Demo](https://my-portfolio-mbnt.vercel.app/) • [View Projects](#-featured-projects) • [Contact Me](mailto:ksaheem7055@gmail.com) • [LinkedIn](https://www.linkedin.com/in/khan-saheem-50535a28b/)
 
 </div>
+
+---
+
+## 🌐 Live Deployment
+
+- **Live URL**: [https://my-portfolio-mbnt.vercel.app/](https://my-portfolio-mbnt.vercel.app/)
+- **Hosting Platform**: [Vercel](https://vercel.com/)
+- **Deployment Status**: Production Ready
 
 ---
 
@@ -212,6 +223,7 @@ npm start
 *Full-Stack Web Developer & AI/ML Enthusiast*  
 Mumbai, Maharashtra, India  
 
+- **Live Portfolio**: [https://my-portfolio-mbnt.vercel.app/](https://my-portfolio-mbnt.vercel.app/)
 - **Email**: [ksaheem7055@gmail.com](mailto:ksaheem7055@gmail.com)
 - **LinkedIn**: [linkedin.com/in/khan-saheem-50535a28b/](https://www.linkedin.com/in/khan-saheem-50535a28b/)
 - **GitHub**: [github.com/khansaheem786](https://github.com/khansaheem786)
