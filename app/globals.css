@@ -1,26 +1,98 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-serif: var(--font-serif), Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-mono: var(--font-mono), "JetBrains Mono", Menlo, Monaco, Consolas, monospace;
+  --font-sans: var(--font-sans), Inter, system-ui, -apple-system, sans-serif;
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #fcfbfa;
+  --foreground: #111827;
+  --card: #ffffff;
+  --card-border: #e5e7eb;
+  --card-hover: #f9fafb;
+  --rule: #e5e7eb;
+  --muted: #6b7280;
+  --accent: #b45309;
+  --accent-secondary: #047857;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+.dark {
+  --background: #0e1116;
+  --foreground: #f0f3f6;
+  --card: #161b22;
+  --card-border: #262c36;
+  --card-hover: #1c2129;
+  --rule: #21262d;
+  --muted: #8b949e;
+  --accent: #d97706;
+  --accent-secondary: #10b981;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  overflow-x: hidden;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+/* Classic crisp scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.4);
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(48, 54, 61, 0.8);
+}
+
+/* Focus styles for accessibility */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Classic card and panel styling */
+.classic-card {
+  background-color: var(--card);
+  border: 1px solid var(--card-border);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.classic-card:hover {
+  border-color: #3b434f;
+  box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.06);
+}
+
+.dark .classic-card:hover {
+  border-color: #444c56;
+  box-shadow: 0 4px 24px -2px rgba(0, 0, 0, 0.35);
+}
+
+/* Classic architectural border grid */
+.classic-divider {
+  border-color: var(--rule);
+}
+
+/* Monospace tag chip */
+.classic-tag {
+  font-family: var(--font-mono);
+  letter-spacing: 0.04em;
+  font-size: 0.75rem;
+  border-radius: 4px;
 }
